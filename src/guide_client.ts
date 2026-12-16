@@ -22,10 +22,10 @@ declare global {
 const GUIDE_SEEN_KEY = 'rpl_guide_seen';
 const GUIDE_CHECK_KEY = 'rpl_guide_checklist_v1';
 
-const IMG_HERO = '/src/assets/images/guide_hero_stadium_1797430456388.jpg';
-const IMG_FAN = '/src/assets/images/guide_fan_predictions_1797430455918.jpg';
-const IMG_COACH = '/src/assets/images/guide_coach_tactics_1797430455831.jpg';
-const IMG_AWAY = '/src/assets/images/guide_away_logistics_1797430457274.jpg';
+const IMG_HERO = '/src/assets/images/guide_hero_stadium_1797430456388.webp';
+const IMG_FAN = '/src/assets/images/guide_fan_predictions_1797430455918.webp';
+const IMG_COACH = '/src/assets/images/guide_coach_tactics_1797430455831.webp';
+const IMG_AWAY = '/src/assets/images/guide_away_logistics_1797430457274.webp';
 
 interface ChecklistItem {
   id: string;
